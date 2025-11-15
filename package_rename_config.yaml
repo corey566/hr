@@ -1,0 +1,5 @@
+package_rename_config:
+  android:
+    package_name: com.codestudio.holahr
+
+
